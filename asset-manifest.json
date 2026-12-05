@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/mp2_password_check/static/css/main.877de888.css",
-    "main.js": "/mp2_password_check/static/js/main.45155a4e.js",
+    "main.css": "/mp2_password_check/static/css/main.1a24c91e.css",
+    "main.js": "/mp2_password_check/static/js/main.84f6623a.js",
     "static/js/453.6a899c5c.chunk.js": "/mp2_password_check/static/js/453.6a899c5c.chunk.js",
     "index.html": "/mp2_password_check/index.html",
-    "main.877de888.css.map": "/mp2_password_check/static/css/main.877de888.css.map",
-    "main.45155a4e.js.map": "/mp2_password_check/static/js/main.45155a4e.js.map",
+    "main.1a24c91e.css.map": "/mp2_password_check/static/css/main.1a24c91e.css.map",
+    "main.84f6623a.js.map": "/mp2_password_check/static/js/main.84f6623a.js.map",
     "453.6a899c5c.chunk.js.map": "/mp2_password_check/static/js/453.6a899c5c.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.877de888.css",
-    "static/js/main.45155a4e.js"
+    "static/css/main.1a24c91e.css",
+    "static/js/main.84f6623a.js"
   ]
 }
