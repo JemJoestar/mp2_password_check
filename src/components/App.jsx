@@ -15,6 +15,7 @@ export const App = () => {
         <div className="main-box">
 
             <div className="password-input-menu">
+                <h1 className="title">Check your password</h1>
                 <input type="text" className="password-input" onInput={(input) => setPassword(input.target.value)} />
 
                 <span>Password Score: {canBeDispayed && passwordCheckResult.score}</span>
