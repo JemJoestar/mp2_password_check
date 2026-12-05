@@ -42,12 +42,14 @@
   display: flex;
   justify-content: center;
   align-items: center;
+  flex-direction: column;
+  gap: 20px;
   height: 100%;
   width: 100%;
 
 }
 
-.password-input-menu {
+.menu {
   display: flex;
   gap: 10px;
   flex-direction: column;
@@ -64,12 +66,12 @@
 
 }
 
-.password-input-menu input {
+.menu input {
   height: 30px;
   font-size: 20px;
 }
 
-.password-input-menu ul {
+.menu ul {
   display: flex;
   flex-direction: column;
   gap: 10px;
@@ -79,9 +81,57 @@
   list-style-position: inside;
 }
 
-.password-input-menu ul li {}
-
 h1,h2,h3,h4,h5{
   margin: 0;
   padding: 0;
+}
+
+.password-generator-menu button{
+  padding: 15px 30px;
+  font-size: 16px;
+  width: fit-content;
+}
+.password-generator-menu{
+  align-items: center;
+}
+
+.menu .output{
+  border-radius: 8px;
+  border-color: #4f5256;
+  border-style: solid;
+  border-width: 2px;
+  padding: 8px 16px;
+  background-color: #e4e4e4;
+  
+  font-size: 20px;
+}
+
+.menu .output:hover{
+  background-color: #c7c7c7;
+  box-shadow: #282c34 0px 0px 1px 1px;
+  -webkit-user-select: none; 
+  -ms-user-select: none;     
+  user-select: none; 
+}
+
+.output-box{
+  display: flex;
+  position: relative;
+}
+
+.copied-status{
+  position: absolute;
+  background-color: rgb(115, 178, 115);
+  padding: 4px 8px;
+  left: -16px;
+  top: -8px;
+  border-style: solid;
+  border-width: 2px;
+  border-color: rgb(61, 100, 61);
+  border-radius: 8px; 
+}
+
+.password-length-slider-box{
+  display: flex;
+  flex-direction: column;
 }
