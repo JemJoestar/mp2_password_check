@@ -21,7 +21,7 @@ export const PasswordGenerator = () => {
         <h1>Generate strong password</h1>
         <div className="password-length-slider-box">
             <span>Password length: {passwordLength}</span>
-            <input type="range" name="range" min={6} max={20} value={passwordLength} onChange={(e) => setPasswordLength(e.target.value)} />
+            <input type="range" name="range" min={10} max={20} value={passwordLength} onChange={(e) => setPasswordLength(e.target.value)} />
         </div>
         <button type="button" onClick={() => setPassword(generatePassword(passwordLength))}>Generate Strong Password</button>
         <div className="output-box">
