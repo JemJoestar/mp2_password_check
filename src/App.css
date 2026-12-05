@@ -32,7 +32,51 @@
   from {
     transform: rotate(0deg);
   }
+
   to {
     transform: rotate(360deg);
   }
 }
+
+.main-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  width: 100%;
+  
+}
+
+.password-input-menu {
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+  padding: 30px;
+  justify-content: center;
+
+  background-color: white;
+  width: 70%;
+  min-width: 260px;
+  box-shadow: #0b0c0e5d 0px 0px 11px 11px;
+  border-radius: 10px;
+
+
+
+}
+
+.password-input-menu input {
+  height: 30px;
+  font-size: 20px;
+}
+
+.password-input-menu ul {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0px;
+  padding: 0px;
+  list-style: circle;
+  list-style-position: inside;
+}
+
+.password-input-menu ul li {}
