@@ -7,7 +7,7 @@ import { InfoButton } from "./InfoButton";
 export const PasswordCheckMenu = () => {
     const [password, setPassword] = useState("");
     const [isPasswordVisible, setIsPasswordVisible] = useState(false)
-    const [currentExplanation, setCurrentExplanation] = useState(0)
+    const [currentExplanation, setCurrentExplanation] = useState(passwordMetrics.length)
     let canBeDispayed = true
     const passwordCheckResult = analyzePassword(password)
 
