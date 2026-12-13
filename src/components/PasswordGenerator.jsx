@@ -24,9 +24,9 @@ export const PasswordGenerator = () => {
             <input type="range" name="range" min={10} max={20} value={passwordLength} onChange={(e) => setPasswordLength(e.target.value)} />
         </div>
         <button type="button" onClick={() => setPassword(generatePassword(passwordLength))}>Generate Strong Password</button>
-        <div className="output-box">
+        {password == "" ? <></> : <div className="output-box">
             <span className="output" onClick={handleCopie}>{password}</span>
             {copied && <span className="copied-status">Copied</span>}
-        </div>
+        </div>}
     </div>)
 }
